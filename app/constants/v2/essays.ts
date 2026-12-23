@@ -170,4 +170,28 @@ const CHARACTER: Essay = {
     ],
 };
 
-export const ESSAYS: Essay[] = [WORST_DAY, START_BY_HAND, SMALLEST_PART, TEAM_OF_SIX, CHARACTER];
+const AI_WRITES_WHAT_YOU_ASK: Essay = {
+    slug: EssaySlug.AiWritesWhatYouAsk,
+    kicker: 'Engineering',
+    title: 'AI writes what you ask for',
+    summary: 'A bot check, a failed quality gate, and why the fundamentals still matter.',
+    readTime: READ_TIME,
+    blocks: [
+        { text: 'Bots found our sign up form before a lot of real people did.' },
+        {
+            text: 'This week I added a bot check to sign ups on Ticketsdeck Events, then to our newsletter form. It felt like a small job. Add the check, test it, ship it.',
+        },
+        { text: 'Then SonarCloud failed the quality gate on the newsletter release.' },
+        {
+            text: "It flagged two existing lines that fire off async calls, a confirmation email and a mailing list sync, without awaiting them. Both handle their own errors, so nothing was broken. But nothing in the code said they were meant to run in the background, and that's exactly the kind of thing that turns into a silent bug six months later. The fix was one word on each line to make the intent explicit, then lint, type checks and tests again before releasing.",
+        },
+        {
+            text: 'Here\'s the part I keep thinking about. If I had vibe coded this whole feature, would the AI have caught it? Probably not. AI writes what you ask for. Ask for "a newsletter form with a bot check" and you get one that works on the happy path. It won\'t think about floating promises, failure paths or code quality gates unless you make them part of the requirement.',
+        },
+        {
+            text: "That's why the fundamentals still matter. AI makes you faster, but you're still the engineer. You have to know what good looks like, so you can ask for it, and so you can spot it when it's missing.",
+        },
+    ],
+};
+
+export const ESSAYS: Essay[] = [WORST_DAY, START_BY_HAND, SMALLEST_PART, TEAM_OF_SIX, CHARACTER, AI_WRITES_WHAT_YOU_ASK];

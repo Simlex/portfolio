@@ -38,7 +38,7 @@ export const THEMES: ThemeChapter[] = [
             detail: "Engineers and designers who've gone on to lead work of their own.",
             figure: '20+',
         },
-        essays: [EssaySlug.TeamOfSix, EssaySlug.Character],
+        essays: [EssaySlug.TeamOfSix, EssaySlug.Character, EssaySlug.AiWritesWhatYouAsk],
     },
 ];
 

@@ -25,6 +25,7 @@ export enum EssaySlug {
     SmallestPart = 'a-ticket-is-the-smallest-part-of-an-experience',
     TeamOfSix = 'what-a-team-of-six-can-ship',
     Character = 'character-comes-before-competence',
+    AiWritesWhatYouAsk = 'ai-writes-what-you-ask-for',
 }
 
 export enum ProjectCategory {
